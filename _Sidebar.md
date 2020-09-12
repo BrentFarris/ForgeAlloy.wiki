@@ -1,5 +1,5 @@
 <details open>
-<summary>[[Forge Networking Alloy]]</summary>
+<summary>[[Home]]</summary>
 
 * [[Directory]]<br>
 * [[Getting Started With Alloy]]<br>
