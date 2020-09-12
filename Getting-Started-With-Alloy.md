@@ -1,6 +1,6 @@
 | Directory | Previous | Next | Examples |
 |---|---|---|---|
-| [[Directory]] | [[Forge Networking Alloy]] | [[Network Messages]] | [[Examples]] |
+| [[Directory]] | [[Home]] | [[Network Messages]] | [[Examples]] |
 
 ---
 
