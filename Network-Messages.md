@@ -84,7 +84,7 @@ What if 2 of my messages have the same message code (6 in our sample)?
 5. Go to one of the conflicting message codes and change the number manually to the number you see in the window
 
 ## Advanced info
-You may have come to this section of the documentation to learn about what the `EngineMessageContract` is and how it works. Before continuing I would like to point out there are many different kinds of attributes that describe message contracts. You can view the code that defines all there attributes [here](https://github.com/BeardedManStudios/ForgeNetworkingRemastered/blob/develop/ForgeAlloy/ForgeAlloyUnity/Assets/ForgeNetworking/Networking/Messaging/ForgeMessageAttribute.cs).
+You may have come to this section of the documentation to learn about what the `EngineMessageContract` is and how it works. Before continuing I would like to point out there are many different kinds of attributes that describe message contracts. You can view the code that defines all there attributes [here](https://github.com/BrentFarris/ForgeAlloy/blob/master/ForgeAlloyUnity/Assets/ForgeNetworking/Networking/Messaging/ForgeMessageAttribute.cs).
 
 The message contract attribute is responsible for separating out the messages by a given id (6 in our sample above). When the message comes across the network there has to be a way of identifying what type of message it is, this code is responsible for looking up what type to create based on the identifier.
 
