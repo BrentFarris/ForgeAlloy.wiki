@@ -1,4 +1,4 @@
-* [[Forge Networking Alloy]]
+* [[Home]]
 * [[Getting Started With Alloy]]
 * **Core Concepts**
   * [[Network Messages]]
