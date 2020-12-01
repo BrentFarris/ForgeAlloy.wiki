@@ -1,7 +1,5 @@
-[[Home]]
-
+[[Home]]<br>
 [[Directory]]<br>
-
 [[Getting Started With Alloy]]<br>
 </details>
 
